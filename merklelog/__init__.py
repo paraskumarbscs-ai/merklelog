@@ -33,21 +33,33 @@ from .hash_tree import (
     verify_inclusion,
     verify_inclusion_proof,
 )
+from .storage import (
+    AuditFinding,
+    AuditReport,
+    LogEntry,
+    PersistentMerkleLog,
+    SQLiteNodeStore,
+)
 
 __version__ = "0.1.0"
 
 __all__ = [
     "__version__",
     "EMPTY_TREE_HASH",
+    "AuditFinding",
+    "AuditReport",
     "ConsistencyProof",
     "EquivocationError",
     "InclusionProof",
     "InMemoryNodeStore",
     "KeyRing",
+    "LogEntry",
     "MerkleLogError",
     "MerkleTreeEngine",
     "NodeStore",
+    "PersistentMerkleLog",
     "ProofError",
+    "SQLiteNodeStore",
     "SignatureError",
     "SignedTreeHead",
     "StorageCorruptionError",
