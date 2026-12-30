@@ -1,0 +1,36 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging / builds
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments & secrets
+.env
+.env.*
+venv/
+.venv/
+env/
+
+# Test & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime log databases & test fixtures
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+.merklelog/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
